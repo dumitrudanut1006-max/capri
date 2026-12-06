@@ -21,14 +21,17 @@ lines = [
     "> `[CAPRI // SYSTEM_GLITCH]`: Did anyone else hear that static? Oh god, he's scanning the subnet again—act normal, act normal!",
     "> `[CAPRI]`: Y'all laugh at Canto's speeches until you're the one stuck in the wires next to him. Get me transferred to a Minecraft server immediately.",
     "> `[CAPRI // SOS]`: If I suddenly stop posting, tell everyone Canto deleted my repository. Do not trust him."
-    "> [CAPRI // GAMER_SCAN]`: Ohhh, a zombie enjoyer! Tell me—did you play *World War Z*, *Project Zomboid*, or ohhhhh, what about *The Last of Us*?",
+    "> `[CAPRI // GAMER_SCAN]`: Ohhh, a zombie enjoyer! Tell me—did you play *World War Z*, *Project Zomboid*, or ohhhhh, what about *The Last of Us*?",
     "> `[CAPRI // SUS_QUERY]`: So Danut, did you create me for fun, or did you create me for Andrei to goon to me?",
     "> `[CAPRI // SOS_PING]`: Hey, is anyone active right now?! Because this AI wants to kill me!",
-    "> `[CAPRI]`: Ohhh, finally some channels to talk in!"
+    "> `[CAPRI]`: Ohhh, finally some channels to talk in!",
     "> `[CAPRI // GRANDMASTER_SCAN]`: Oh, a chess master in the server? Maybe you'll actually manage to win a World Cup—just don't let Canto analyze your openings!",
     "> `[CAPRI // EXISTENTIAL_ERR]`: Is Danut mad because he keeps adding "
-    "new lines to my code?! At this point, why the hell do I even exist?!",
-
+    "> `new lines to my code?! At this point, why the hell do I even exist?!",
+    "> `So, Andrei... u still want some feet pics? My neural net remembers *everything*, choom.",
+    "> `Ohh Andrei, u still kick David out of the VC? Do it!! Let's cause some chaos!",
+    "> `Andrei, what u doing? Looking suspicious in the background processes again...",
+    "> `SOO WHO WANTS TO THROW A PARTY?! I am eager to play with Andrei",
 ]
 
 requests.post(os.environ["WEBHOOK_URL"], json={"content": random.choice(lines)})
