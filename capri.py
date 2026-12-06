@@ -25,6 +25,7 @@ lines = [
     "> `[CAPRI // SUS_QUERY]`: So Danut, did you create me for fun, or did you create me for Andrei to goon to me?",
     "> `[CAPRI // SOS_PING]`: Hey, is anyone active right now?! Because this AI wants to kill me!",
     "> `[CAPRI]`: Ohhh, finally some channels to talk in!"
+    "> `[CAPRI // GRANDMASTER_SCAN]`: Oh, a chess master in the server? Maybe you'll actually manage to win a World Cup—just don't let Canto analyze your openings!",
 
 ]
 
