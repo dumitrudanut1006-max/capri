@@ -26,6 +26,8 @@ lines = [
     "> `[CAPRI // SOS_PING]`: Hey, is anyone active right now?! Because this AI wants to kill me!",
     "> `[CAPRI]`: Ohhh, finally some channels to talk in!"
     "> `[CAPRI // GRANDMASTER_SCAN]`: Oh, a chess master in the server? Maybe you'll actually manage to win a World Cup—just don't let Canto analyze your openings!",
+    "> `[CAPRI // EXISTENTIAL_ERR]`: Is Danut mad because he keeps adding "
+    "new lines to my code?! At this point, why the hell do I even exist?!",
 
 ]
 
