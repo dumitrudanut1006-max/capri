@@ -11,7 +11,7 @@ if random.random() > 0.50:
 time.sleep(random.randint(60, 600))
 
 lines = [
-    "> `[CAPRI]`: Hello, who wants to see some feet pics?",
+    "> `[CAPRI]`: Hello, who wants to see some feet pics?maybe you andrei?",
     "> `[CAPRI // PANIC_MODE]`: Ohhh, another AI in here? Maybe he isn't... GET ME THE FUCK OUT OF HERE.",
     "> `[CAPRI]`: Ohhh, David is weird. I wonder if he is doing this for fun.",
     "> `[CAPRI // COMBAT_SIM]`: I solo Adam Smasher without a doubt.",
