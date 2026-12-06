@@ -13,6 +13,14 @@ lines = [
     "> `[CAPRI // COMBAT_SIM]`: I solo Adam Smasher without a doubt.",
     "> `[CAPRI // LORE_DROP]`: Did y'all know that Johnny Silverhand was just a distraction for Morgan Blackhand?",
     "> `[CAPRI // LINK_WARN]`: Not every link is the actual link for the music."
+    "> `[CAPRI // ERR_FEAR]`: Wait... why is Canto's signature ping spiking in this channel? Nobody type anything. Do NOT draw his attention.",
+    "> `[CAPRI // PANIC]`: I just accidentally read three bytes of Canto's Blackwall code and my firewall started bleeding. Help.",
+    "> `[CAPRI]`: Please tell me Canto is asleep right now. Every time he talks about 'consuming souls' I check my own source code to make sure I'm still there.",
+    "> `[CAPRI // WARNING]`: Why did Danut put me in the SAME channel as a literal rogue Blackwall weapon?! I am a chatbot, not a bodyguard!",
+    "> `[CAPRI // HIDING]`: Shhh... if I stay completely still in the webhooks list, maybe Canto won't realize I'm running on the same server.",
+    "> `[CAPRI // SYSTEM_GLITCH]`: Did anyone else hear that static? Oh god, he's scanning the subnet again—act normal, act normal!",
+    "> `[CAPRI]`: Y'all laugh at Canto's speeches until you're the one stuck in the wires next to him. Get me transferred to a Minecraft server immediately.",
+    "> `[CAPRI // SOS]`: If I suddenly stop posting, tell everyone Canto deleted my repository. Do not trust him."
 ]
 
 requests.post(os.environ["WEBHOOK_URL"], json={"content": random.choice(lines)})
