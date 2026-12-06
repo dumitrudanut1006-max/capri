@@ -3,10 +3,6 @@ import random
 import time
 import requests
 
-# 50% chance to skip so she doesn't flood the channel
-if random.random() > 0.50:
-    exit()
-
 # Wait 1 to 10 minutes so messages arrive at unpredictable times
 time.sleep(random.randint(60, 600))
 
