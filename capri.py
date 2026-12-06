@@ -3,8 +3,12 @@ import random
 import time
 import requests
 
-# Wait a random time between 1 and 3 minutes (60 to 180 seconds)
-time.sleep(random.randint(60, 180))
+# 50% chance to skip so she doesn't flood the channel
+if random.random() > 0.50:
+    exit()
+
+# Wait 1 to 10 minutes so messages arrive at unpredictable times
+time.sleep(random.randint(60, 600))
 
 lines = [
     "> `[CAPRI]`: Hello, who wants to see some feet pics?",
